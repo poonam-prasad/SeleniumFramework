@@ -18,6 +18,7 @@ public class ErrorValidations extends BaseTest {
 
         landingPage.loginApplicationError("poonamprasad94@gmail.com", "wrong@123");
         Assert.assertEquals(landingPage.getErrorMsg(), "Incorrect email or password.");
+        System.out.println("Modifications");
     }
 
     @Test(groups={"errorTests"})
