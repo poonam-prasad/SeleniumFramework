@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite  name="All Test Suite">
+<groups>
+    <run>
+        <include name="Purchase"/>
+    </run>
+</groups>
+    <test verbose="2" preserve-order="true" name="ErrorValidations" >
+        <classes>
+            <class name="com.testingproject.Tests.Test1">
+            </class>
+        </classes>
+    </test>
+  </suite>

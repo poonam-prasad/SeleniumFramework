@@ -1,0 +1,1 @@
+{"uuid":"da5108a9-080b-4480-971c-c7c7075695b5","name":"SeleniumAdvancedFramework","children":["d8cc0aed-a39d-4afd-a4b6-1add60ea178e"],"befores":[{"name":"reporter","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1757763082279,"stop":1757763082429}],"afters":[],"start":1757763082267,"stop":1757763086885}

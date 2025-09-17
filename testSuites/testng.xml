@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="All Test Suite">
+    <listeners>
+        <listener class-name="com.testingproject.TestComponents.Listeners"></listener>
+    </listeners>
+    <test thread-count="2" name="SubmitOrderTest">
+        <classes>
+            <class name="com.testingproject.Tests.Test1">
+            </class>
+        </classes>
+    </test>
+
+    <test thread-count="2" name="ErrorValidations">
+        <classes>
+            <class name="com.testingproject.Tests.ErrorValidations">
+            </class>
+        </classes>
+    </test>
+
+    <test thread-count="2" name="StandaloneTest">
+        <classes>
+            <class name="com.testingproject.Tests.StandAloneTest">
+            </class>
+        </classes>
+    </test>
+  </suite>
